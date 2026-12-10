@@ -8,15 +8,12 @@ export default function Home() {
         <div className="container">
           <span className="eyebrow">Local agent action control · proof in progress</span>
           <h1 className="hero-title">
-            Put policy before
-            <br />
-            an agent action.
+            Set policy for an agent’s GitHub writes.
           </h1>
           <p className="hero-sub">
-            AgentGuard is building a private, last-mile policy boundary for
-            consequential agent actions. The current packages provide policy
-            evaluation and compatibility telemetry; executor-owned firewall proof
-            remains pending.
+            See an allowed write create a file and a denied write leave it absent.
+            The recorded installation ran the agent and broker under the same operating-system
+            identity. Review both outcomes and the limits of that setup.
           </p>
           <div className="cta-row">
             <Link className="btn btn-primary" href="/proof">

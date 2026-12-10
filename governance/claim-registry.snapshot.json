@@ -1,9 +1,9 @@
 {
   "schemaVersion": "agentguard.claim-registry-snapshot/v1",
-  "sourceCoreCommit": "c03aaee7ff9e352d07d5e56d1ca1ebc51bf318b7",
-  "registryDigest": "sha256:c728bd9a3067da23f1c154057baeb16478567b3ae3feec6e856a22480cdc9c05",
-  "generatedAt": "2026-11-02T00:03:52Z",
-  "claimsDigest": "sha256:d2912e133176f410110cd613a8981c8c98359cfa842f2dc1a4952d810ff0f2e2",
+  "sourceCoreCommit": "6ca90ba2a21a59a409e27371395f1bcabb1f022b",
+  "registryDigest": "sha256:20eba6aae7810957138a0cc926c36ba82354c42d9e8b7d8e222dceb2e5e8132a",
+  "generatedAt": "2026-12-10T11:46:13Z",
+  "claimsDigest": "sha256:8d357478540a95038d1710bf89a1dd667162c8d94fde8832bc250cd389174c1a",
   "claims": [
     {
       "id": "public.compliance-and-assurance",
@@ -27,9 +27,9 @@
         "No current publishable evidence in this inventory proves regulator sign-off, auditor acceptance, compliance outcomes, or universal enforcement."
       ],
       "qualification": "These locators are registered as correction-required public copy, not verified outcomes.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "security-product",
+      "reviewedAt": "2026-12-10T00:00:00Z",
+      "expiresAt": "2027-01-09T00:00:00Z",
+      "reviewer": "Codex source and published-surface review",
       "surfaceIds": [
         "web.blog.apra-article",
         "web.compliance.page",
@@ -61,9 +61,9 @@
         "No comparative market study or exact real-runtime proof is registered."
       ],
       "qualification": "Current integration evidence supports compatibility source shape only.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "phase-1-authority-review",
+      "reviewedAt": "2026-12-10T00:00:00Z",
+      "expiresAt": "2027-01-09T00:00:00Z",
+      "reviewer": "Codex source and published-surface review",
       "surfaceIds": [
         "web.openclaw.page"
       ]
@@ -90,9 +90,9 @@
         "This phase does not authorize paid-tier promises, SLA publication, or a broad relaunch."
       ],
       "qualification": "All commercial and distribution locators remain correction-required until evidence is resolved.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "phase-1-authority-review",
+      "reviewedAt": "2026-12-10T00:00:00Z",
+      "expiresAt": "2027-01-09T00:00:00Z",
+      "reviewer": "Codex source and published-surface review",
       "surfaceIds": [
         "web.pricing.page",
         "web.self-hosted.page"
@@ -120,9 +120,9 @@
         "Repository source shows assertions but contains no current publishable fleet or customer evidence."
       ],
       "qualification": "The assertions remain visibly red for evidence resolution or withdrawal.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "phase-1-authority-review",
+      "reviewedAt": "2026-12-10T00:00:00Z",
+      "expiresAt": "2027-01-09T00:00:00Z",
+      "reviewer": "Codex source and published-surface review",
       "surfaceIds": [
         "web.about.history",
         "web.footer.claims"
@@ -155,9 +155,9 @@
         "Core API install examples now match package manifests; website routes, configuration, and examples remain separately qualified until corrected."
       ],
       "qualification": "A source example proves only its exact route or manifest relationship, not deployment, publication, or broader product availability.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "docs-maintainers",
+      "reviewedAt": "2026-12-10T00:00:00Z",
+      "expiresAt": "2027-01-09T00:00:00Z",
+      "reviewer": "Codex source and published-surface review",
       "surfaceIds": [
         "web.blog.index",
         "web.header.claims",
