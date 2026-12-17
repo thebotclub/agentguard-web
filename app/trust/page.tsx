@@ -97,7 +97,7 @@ export default function TrustPage() {
           <p>
             The V1 contracts for assurance tiers, key lifecycle, failure
             matrix, and rollback states are checked into the core
-            repository; the{' '}
+            repository (private while AgentGuard is pre-GA); the{' '}
             <Link href="/docs/#policy">policy reference</Link> restates
             their default and fail-closed semantics. These contracts
             define intended V1 behavior; they do not by themselves

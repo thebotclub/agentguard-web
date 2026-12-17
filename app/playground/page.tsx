@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import PlaygroundClient from './PlaygroundClient';
 
 export const metadata: Metadata = {
-  title: 'Policy evaluator — AgentGuard playground',
+  title: { absolute: 'Policy evaluator — AgentGuard playground' },
   description: 'Replay demo proposals against the public policy API. This evaluator does not execute agent tools or prove the broker topology.',
   openGraph: {
     title: 'AgentGuard playground — inspect policy decisions',

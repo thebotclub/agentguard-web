@@ -241,7 +241,7 @@ rules:
                 <li>Published package manifest</li>
                 <li>Canonical local v1 contracts</li>
                 <li>OpenClaw compatibility hook</li>
-                <li>BSL 1.1 source licence</li>
+                <li>Source-available licence (BSL 1.1)</li>
               </ul>
             </div>
             <div className="price-card featured">
@@ -251,7 +251,7 @@ rules:
                 <li>Independent compatibility release</li>
                 <li>HTTP policy evaluation</li>
                 <li>No TypeScript v1 parity claim</li>
-                <li>BSL 1.1 source licence</li>
+                <li>Source-available licence (BSL 1.1)</li>
                 <li>Published package manifest</li>
               </ul>
             </div>

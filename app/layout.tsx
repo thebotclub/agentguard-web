@@ -15,7 +15,6 @@ export const metadata: Metadata = {
     title: 'AgentGuard',
     description:
       'Local policy contracts and compatibility telemetry for AI agent actions, with explicit assurance limits.',
-    url: 'https://agentguard.tech',
     siteName: 'AgentGuard',
     type: 'website',
   },

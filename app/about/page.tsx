@@ -24,8 +24,9 @@ export default function AboutPage() {
           <p>
             AgentGuard is built by{' '}
             <strong>The Bot Club Pty Ltd</strong> — an Australian company
-            (ABN 99 695 980 226) developing open source for agent policy
-            evaluation, local contracts, and explicit assurance boundaries.
+            (ABN 99 695 980 226) developing source-available software
+            (Business Source License 1.1) for agent policy evaluation, local
+            contracts, and explicit assurance boundaries.
           </p>
           <p>
             The Bot Club ships{' '}
@@ -133,7 +134,7 @@ export default function AboutPage() {
               <a href="https://pypi.org/project/agentguard-tech/">PyPI</a>{' '}
               under{' '}
               <Link href="/docs/#source">
-                BSL 1.1
+                BSL 1.1 (source-available, not open source)
               </Link>
               .
             </li>
@@ -176,7 +177,7 @@ export default function AboutPage() {
         >
           <h3 style={{ marginTop: 0 }}>The Bot Club Pty Ltd</h3>
           <p style={{ color: 'var(--text-muted)', marginBottom: 0 }}>
-            ABN 99 695 980 226 · Melbourne, Australia ·{' '}
+            ABN 99 695 980 226 · Level 27, 101 Collins Street, Melbourne VIC 3000 ·{' '}
             <a href="mailto:hani@thebot.club">hani@thebot.club</a>
           </p>
         </div>

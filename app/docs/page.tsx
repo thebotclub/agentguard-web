@@ -387,7 +387,8 @@ Content-Type: application/json
           <h2 id="source">Source</h2>
           <p>
             Both packages are licensed under the Business Source License
-            1.1 — not MIT, not Apache. Read the licence terms shipped in
+            1.1. BSL 1.1 is a source-available licence, not an open source
+            licence (not MIT, not Apache). Read the licence terms shipped in
             the package before relying on either commercially.
           </p>
           <p>
