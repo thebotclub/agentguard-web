@@ -1,78 +1,80 @@
-# agentguard-web
+# agentguard-web: website for AgentGuard by The Bot Club
 
-The AgentGuard marketing site — Next.js 15 (App Router), React 19, static export, deploys to Cloudflare Pages.
+Source for [agentguard.tech](https://agentguard.tech), the website and
+documentation for AgentGuard by The Bot Club: local policy contracts and
+compatibility telemetry for AI agent actions.
 
-## Live
+Built by **The Bot Club Pty Ltd** (ABN 99 695 980 226), Melbourne, Australia.
+Group site: [thebot.club](https://thebot.club). Contact:
+[support@thebot.club](mailto:support@thebot.club).
 
-- Production (when DNS cut over): https://agentguard.tech
-- Staging (Cloudflare Pages): https://staging.agentguard.tech
-- Preview (Perplexity Computer, for review only): see `sprintA2-website-report.md`
+This repository holds the website only. The AgentGuard packages themselves are
+published separately:
+
+- npm: [`@the-bot-club/agentguard`](https://www.npmjs.com/package/@the-bot-club/agentguard)
+- PyPI: [`agentguard-tech`](https://pypi.org/project/agentguard-tech/)
+
+## Licensing
+
+- **This website's code** is released under the MIT License (see `LICENSE`).
+- **AgentGuard itself** (the npm and PyPI packages) is licensed under the
+  Business Source License 1.1. That is a source-available licence, not an open
+  source licence. The `LICENSE` file shipped in each package is authoritative;
+  see [agentguard.tech/docs/#source](https://agentguard.tech/docs/#source).
 
 ## Stack
 
-- Next.js 15 (App Router)
-- React 19
-- Plain CSS (no Tailwind) — design tokens in `app/globals.css`
-- `output: 'export'` — static HTML, deploys anywhere
+- Next.js 15 (App Router), React 19
+- Plain CSS, with design tokens in `app/globals.css`
+- Static export (`output: 'export'`), so the build is plain HTML, CSS and JS
+- Node 24.20.0 and npm 11.19.0 (pinned in `package.json` and `.node-version`)
 
-## Pages
-
-- `/` — homepage (hero, integrations, why, how, OpenClaw, Tribunal pair, pricing snapshot)
-- `/openclaw` — OpenClaw fleet governance
-- `/compliance` — current evidence limits; no regulator or certification outcome
-- `/pricing` — full feature comparison
-- `/self-hosted` — Docker + Helm
-- `/blog` — coming soon placeholder
-- `/docs` — documentation: quickstart, policy YAML reference, OpenClaw/MCP
-  adapters, authentication, telemetry, kill switch, source, support,
-  limitations
-
-## Develop
+## Run locally
 
 ```bash
-npm install
+npm ci
 npm run dev          # http://localhost:3000
 ```
 
-## Build (production)
+## Checks
 
 ```bash
-npm run build        # output: ./out
+npm run check:claims # material-claim gate (see governance/)
+npm test
+npm run typecheck
+npm run lint
 ```
 
-The `out/` directory is what you upload to Cloudflare Pages (or any static host).
-
-## Build (preview)
-
-Use this when serving the bundle from a sub-path (e.g. the Perplexity Computer
-preview URL). It rewrites `/_next/...` references to relative paths.
+## Build
 
 ```bash
-npm run build:preview
+npm run build        # static site in ./out
 ```
 
-## Deploy targets
+`out/` can be served from any static host. `npm run build:preview` also
+rewrites asset paths to relative ones, for serving the build from a sub-path.
 
-### Cloudflare Pages (primary)
+The live site is deployed to Cloudflare Pages from `main` by
+`.github/workflows/deploy.yml`, after the checks above pass.
 
-1. In Cloudflare, create a Pages project, connect this GitHub repo
-   (`thebotclub/agentguard-web`).
-2. Set:
-   - Build command: `npm run build`
-   - Build output directory: `out`
-   - Node version: 20
-3. Add a custom domain `staging.agentguard.tech` (CNAME → `*.pages.dev`).
-4. Once verified, promote to `agentguard.tech` apex (CNAME flattening on
-   Cloudflare or `ALIAS` on registrar).
+## Repository layout
 
-### Direct static upload
+- `app/`: pages and shared components
+- `content/blog/`: blog posts in Markdown
+- `public/`: favicon, `robots.txt`, `sitemap.xml`
+- `governance/`: the claim registry snapshot and the list of pages whose
+  public claims are checked by `npm run check:claims`
+- `named-action-proof-*.txt`: evidence files, not stray artifacts. They were
+  written to this repository by the AgentGuard broker during the named-action
+  test described at [agentguard.tech/proof](https://agentguard.tech/proof/),
+  and that page cites their paths and blob hashes. Please do not move, edit or
+  delete them.
 
-```bash
-npm run build
-# upload ./out to your CDN of choice
-```
+## Security
 
-## Brand & company
+See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
 
-- The Bot Club Pty Ltd · ABN 99 695 980 226
-- Sister product: https://tribunal.dev (coding agents)
+## Related
+
+- [Tribunal](https://tribunal.dev): governance for coding agents, also from
+  The Bot Club.

@@ -187,7 +187,8 @@ describe("responsive header contract", () => {
     assert.match(header, /href="\/playground"[\s\S]*?Evaluate policy/u);
     assert.match(
       header,
-      /href="https:\/\/calendly\.com\/hani-thebot\/30min"[\s\S]*?Book a review/u,
+      /href="mailto:support@thebot\.club\?subject=AgentGuard%20review"[\s\S]*?Email us/u,
     );
+    assert.doesNotMatch(header, /calendly\.com|hani@thebot\.club/iu);
   });
 });

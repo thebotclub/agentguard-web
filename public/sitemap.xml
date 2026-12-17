@@ -10,6 +10,7 @@
   <url><loc>https://agentguard.tech/pricing/</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://agentguard.tech/self-hosted/</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://agentguard.tech/blog/</loc><priority>0.6</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://agentguard.tech/blog/reading-apra-may-1-letter/</loc><priority>0.5</priority><changefreq>yearly</changefreq></url>
   <url><loc>https://agentguard.tech/about/</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://agentguard.tech/privacy/</loc><priority>0.4</priority><changefreq>yearly</changefreq></url>
   <url><loc>https://agentguard.tech/terms/</loc><priority>0.4</priority><changefreq>yearly</changefreq></url>

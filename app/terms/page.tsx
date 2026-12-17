@@ -43,8 +43,9 @@ export default function TermsPage() {
           </p>
           <p>
             Published TypeScript and Python packages are available from npm
-            and PyPI. Those packages are licensed under BSL 1.1, as described
-            on the{' '}
+            and PyPI. Those packages are licensed under the Business Source
+            License 1.1, a source-available licence (not an open source
+            licence), as described on the{' '}
             <Link href="/docs/#source">source section of the docs</Link>. The
             package licences, not these Terms, govern your use of the
             packages themselves.
@@ -132,7 +133,7 @@ export default function TermsPage() {
           <h2>9. Contact</h2>
           <p>
             Questions about these Terms:{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>.
+            <a href="mailto:support@thebot.club">support@thebot.club</a>.
           </p>
           <p>
             The Bot Club Pty Ltd, Level 27, 101 Collins Street, Melbourne, VIC

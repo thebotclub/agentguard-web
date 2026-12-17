@@ -363,8 +363,8 @@ export default function PlaygroundPage() {
               <h3>Need to test one exact action?</h3>
               <p>Bring the capability, caller identity, and bypass paths. Keep the discussion narrow and evidence-led.</p>
               <div style={{ marginTop: 14 }}>
-                <a className="btn btn-primary btn-sm" href="https://calendly.com/hani-thebot/30min">
-                  Discuss a technical evaluation
+                <a className="btn btn-primary btn-sm" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+                  Email us about an evaluation
                 </a>
               </div>
             </div>

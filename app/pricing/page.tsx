@@ -15,9 +15,9 @@ const features: Array<{
 }> = [
   { label: 'TypeScript SDK', current: '0.15.0', evidence: 'Package manifest', limit: 'Compatibility paths are not firewall proof', next: 'Named-action intercept is not isolation' },
   { label: 'Python SDK', current: '0.15.0', evidence: 'Package manifest', limit: 'No TypeScript v1 parity claim', next: 'Compatibility fixes only' },
-  { label: 'OpenClaw hook', current: 'Source available', evidence: 'Structural hook tests', limit: 'Can be disabled or bypassed', next: 'MCP-stdio broker' },
-  { label: 'MCP adapters', current: 'Source available', evidence: 'HTTP/in-process tests', limit: 'No separate capability owner', next: 'MCP-stdio broker' },
-  { label: 'Local v1 contracts', current: 'Source available', evidence: 'Schema and conformance tests', limit: 'No deployment outcome implied', next: 'Vertical broker path' },
+  { label: 'OpenClaw hook', current: 'Published (BSL 1.1)', evidence: 'Structural hook tests', limit: 'Can be disabled or bypassed', next: 'MCP-stdio broker' },
+  { label: 'MCP adapters', current: 'Published (BSL 1.1)', evidence: 'HTTP/in-process tests', limit: 'No separate capability owner', next: 'MCP-stdio broker' },
+  { label: 'Local v1 contracts', current: 'Published (BSL 1.1)', evidence: 'Schema and conformance tests', limit: 'No deployment outcome implied', next: 'Vertical broker path' },
   { label: 'Firewall proof', current: 'Pending', evidence: 'No GO artifact yet', limit: 'Unproven until topology gate', next: 'Owned canary spike' },
   { label: 'Public prices', current: 'Not published', evidence: 'No authorised offer', limit: 'No paid plan commitment', next: 'Future decision' },
   { label: 'Retention', current: 'Not promised', evidence: 'No authorised service terms', limit: 'No duration claim', next: 'Future decision' },
@@ -41,7 +41,7 @@ export default function PricingPage() {
           <span className="eyebrow plain">Availability</span>
           <h1 style={{ marginTop: 18 }}>No public price or paid tier is offered.</h1>
           <p className="hero-sub" style={{ marginTop: 14 }}>
-            The packages can be inspected today. Commercial terms, service levels,
+            AgentGuard by The Bot Club packages can be inspected today. Commercial terms, service levels,
             retention promises, and broad deployment offers remain unpublished.
           </p>
         </div>
@@ -58,7 +58,7 @@ export default function PricingPage() {
                 <li>Canonical local v1 contracts</li>
                 <li>OpenClaw compatibility hook</li>
                 <li>MCP compatibility adapters</li>
-                <li>BSL 1.1 source licence</li>
+                <li>Source-available licence (BSL 1.1)</li>
               </ul>
             </div>
             <div className="price-card featured">
@@ -69,7 +69,7 @@ export default function PricingPage() {
                 <li>HTTP policy evaluation</li>
                 <li>Compatibility adapters</li>
                 <li>No TypeScript v1 parity claim</li>
-                <li>BSL 1.1 source licence</li>
+                <li>Source-available licence (BSL 1.1)</li>
               </ul>
             </div>
             <div className="price-card">
@@ -94,8 +94,8 @@ export default function PricingPage() {
                     deployment promise, or retention term is offered in this phase.
                   </p>
                 </div>
-                <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-                  Discuss a technical evaluation
+                <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+                  Email us about an evaluation
                 </a>
               </div>
             </div>
@@ -143,8 +143,8 @@ export default function PricingPage() {
             Want to evaluate the current artifacts?
           </h2>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">Discuss a technical evaluation</a>
-            <a className="btn btn-secondary" href="mailto:hani@thebot.club">Email the project maintainer</a>
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">Email us about an evaluation</a>
+            <a className="btn btn-secondary" href="/docs/">Read the docs</a>
           </div>
         </div>
       </section>

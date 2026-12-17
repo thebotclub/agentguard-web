@@ -4,7 +4,7 @@ import Link from 'next/link';
 export const metadata: Metadata = {
   title: 'Self-hosting status',
   description:
-    'The AgentGuard repository includes self-hosting references. No supported image, chart, cluster, or isolated-environment distribution is claimed.',
+    'The private AgentGuard core repository includes self-hosting references. No supported image, chart, cluster, or isolated-environment distribution is claimed.',
 };
 
 export default function SelfHostedPage() {
@@ -17,14 +17,15 @@ export default function SelfHostedPage() {
             Inspect the local sources before choosing a deployment path.
           </h1>
           <p className="lede" style={{ marginTop: 18 }}>
-            The repository contains Docker Compose, Helm, and self-hosting source
-            references. Their presence does not establish a released image or
+            The core repository, which is private while AgentGuard is pre-GA
+            and available on request, contains Docker Compose, Helm, and
+            self-hosting source references. Their presence does not establish a released image or
             chart, a supported cluster topology, outbound-call behavior, or an
             isolated-environment assurance claim.
           </p>
           <div className="cta-row" style={{ justifyContent: 'flex-start', marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss source evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20source%20evaluation">
+              Email us about source access
             </a>
             <Link className="btn btn-secondary" href="/docs/#source">
               Read about source access →
@@ -99,13 +100,13 @@ helm template agentguard ./helm/agentguard
             Need a private deployment boundary?
           </h2>
           <p className="lede" style={{ margin: '14px auto 0', textAlign: 'center' }}>
-            Start with the repository and verify the exact topology yourself.
+            Request source access, then verify the exact topology yourself.
             No paid deployment tier or isolated-environment support commitment is
             published here.
           </p>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss source evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20source%20evaluation">
+              Email us about source access
             </a>
           </div>
         </div>

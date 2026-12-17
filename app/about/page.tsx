@@ -13,7 +13,7 @@ export default function AboutPage() {
         <span className="eyebrow plain">About</span>
         <h1 style={{ marginTop: 14 }}>Built with the limits visible.</h1>
         <p className="lede" style={{ marginTop: 14 }}>
-          AgentGuard is developing a private, last-mile policy boundary for
+          AgentGuard by The Bot Club is developing a private, last-mile policy boundary for
           consequential agent actions. The current packages expose local
           contracts and compatibility telemetry; the stronger broker topology
           is still being tested.
@@ -24,8 +24,9 @@ export default function AboutPage() {
           <p>
             AgentGuard is built by{' '}
             <strong>The Bot Club Pty Ltd</strong> — an Australian company
-            (ABN 99 695 980 226) developing open source for agent policy
-            evaluation, local contracts, and explicit assurance boundaries.
+            (ABN 99 695 980 226) developing source-available software
+            (Business Source License 1.1) for agent policy evaluation, local
+            contracts, and explicit assurance boundaries.
           </p>
           <p>
             The Bot Club ships{' '}
@@ -133,7 +134,7 @@ export default function AboutPage() {
               <a href="https://pypi.org/project/agentguard-tech/">PyPI</a>{' '}
               under{' '}
               <Link href="/docs/#source">
-                BSL 1.1
+                BSL 1.1 (source-available, not open source)
               </Link>
               .
             </li>
@@ -149,8 +150,8 @@ export default function AboutPage() {
             Current conversations are technical evaluations, not paid offers,
             service commitments, or readiness assessments. If you want to inspect
             the narrow action path and its limitations,{' '}
-            <a href="https://calendly.com/hani-thebot/30min">
-              book a 30-minute technical evaluation
+            <a href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+              email us at support@thebot.club
             </a>
             . We&rsquo;ll start with the exact capability, caller identity, bypass
             paths, and evidence you can verify.
@@ -159,8 +160,8 @@ export default function AboutPage() {
           <h2>Who's writing this</h2>
           <p>
             <strong>Hani Koshaji</strong> — founder, The Bot Club, and maintainer
-            of the AgentGuard project. Reach me at{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a> or on{' '}
+            of the AgentGuard project. Reach the team at{' '}
+            <a href="mailto:support@thebot.club">support@thebot.club</a>, or me on{' '}
             <a href="https://www.linkedin.com/in/hanikoshaji">LinkedIn</a>.
           </p>
         </div>
@@ -176,8 +177,8 @@ export default function AboutPage() {
         >
           <h3 style={{ marginTop: 0 }}>The Bot Club Pty Ltd</h3>
           <p style={{ color: 'var(--text-muted)', marginBottom: 0 }}>
-            ABN 99 695 980 226 · Melbourne, Australia ·{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>
+            ABN 99 695 980 226 · Level 27, 101 Collins Street, Melbourne VIC 3000 ·{' '}
+            <a href="mailto:support@thebot.club">support@thebot.club</a>
           </p>
         </div>
       </div>

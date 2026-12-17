@@ -9,7 +9,7 @@ export function SiteFooter() {
           <div>
             <div className="brand" style={{ marginBottom: 14 }}>
               <BrandMark size={24} />
-              <span>AgentGuard</span>
+              <span>AgentGuard <span className="brand-by">by The Bot Club</span></span>
             </div>
             <p style={{ color: 'var(--text-muted)', maxWidth: '32ch', fontSize: '0.92rem', lineHeight: 1.6 }}>
               Local policy contracts and compatibility telemetry for AI agent
@@ -41,8 +41,8 @@ export function SiteFooter() {
             <h4>Company</h4>
             <ul>
               <li><Link href="/about">About</Link></li>
-              <li><a href="https://calendly.com/hani-thebot/30min">Book a review</a></li>
-              <li><a href="mailto:hani@thebot.club">Contact</a></li>
+              <li><a href="mailto:support@thebot.club?subject=AgentGuard%20review">Request a review</a></li>
+              <li><a href="mailto:support@thebot.club">Contact</a></li>
               <li><a href="https://tribunal.dev">Tribunal (coding agents)</a></li>
               <li><Link href="/privacy">Privacy</Link></li>
               <li><Link href="/terms">Terms</Link></li>

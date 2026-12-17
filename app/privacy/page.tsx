@@ -14,7 +14,7 @@ export default function PrivacyPage() {
         <span className="eyebrow plain">Legal</span>
         <h1 style={{ marginTop: 14 }}>Privacy policy</h1>
         <p className="lede" style={{ marginTop: 14 }}>
-          Last updated: 14 November 2026
+          Last updated: 17 December 2026
         </p>
 
         <div className="prose" style={{ marginTop: 48 }}>
@@ -50,12 +50,9 @@ export default function PrivacyPage() {
           </p>
           <p>
             <strong>Information you provide.</strong> When you email us at{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>, we collect
+            <a href="mailto:support@thebot.club">support@thebot.club</a>, we collect
             your email address, any name or other details you include, and the
-            content of your message. When you book a technical evaluation
-            through Calendly, Calendly collects the information you submit on
-            that booking form (typically your name, email address, and meeting
-            details) and shares with us what is needed to hold the meeting.
+            content of your message.
           </p>
           <p>
             <strong>Policy evaluator.</strong> The public policy evaluator on
@@ -127,8 +124,7 @@ export default function PrivacyPage() {
             <li>
               Service providers we use to run the website and related
               communications — including Cloudflare (hosting and content
-              delivery), Google Fonts (font delivery), and Calendly (meeting
-              bookings, if you choose to book) — under their respective terms
+              delivery) and Google Fonts (font delivery) — under their respective terms
               and, where applicable, contractual obligations of
               confidentiality and security.
             </li>
@@ -195,8 +191,8 @@ export default function PrivacyPage() {
           </ul>
           <p>
             To exercise any of these rights, email us at{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>. Support is
-            by email only. We reply within 1 business day.
+            <a href="mailto:support@thebot.club">support@thebot.club</a>. Support is
+            by email only. We aim to reply within one business day.
           </p>
           <p>
             If you are not satisfied with our response, you may lodge a
@@ -226,7 +222,7 @@ export default function PrivacyPage() {
             information:
           </p>
           <p>
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>
+            <a href="mailto:support@thebot.club">support@thebot.club</a>
             <br />
             The Bot Club Pty Ltd, Level 27, 101 Collins Street, Melbourne, VIC
             3000, Australia

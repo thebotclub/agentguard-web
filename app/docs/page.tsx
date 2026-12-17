@@ -12,7 +12,7 @@ export default function DocsPage() {
     <section className="section flush" style={{ paddingTop: 96 }}>
       <div className="container" style={{ maxWidth: 860 }}>
         <span className="eyebrow plain">Documentation</span>
-        <h1 style={{ marginTop: 18 }}>Documentation.</h1>
+        <h1 style={{ marginTop: 18 }}>AgentGuard by The Bot Club documentation.</h1>
         <p className="lede" style={{ marginTop: 14 }}>
           How to call the policy engine offline or over HTTP, the YAML
           policy schema, the OpenClaw and MCP adapters, authentication,
@@ -387,7 +387,8 @@ Content-Type: application/json
           <h2 id="source">Source</h2>
           <p>
             Both packages are licensed under the Business Source License
-            1.1 — not MIT, not Apache. Read the licence terms shipped in
+            1.1. BSL 1.1 is a source-available licence, not an open source
+            licence (not MIT, not Apache). Read the licence terms shipped in
             the package before relying on either commercially.
           </p>
           <p>
@@ -399,17 +400,13 @@ Content-Type: application/json
           <p>
             The core repository is private while the project is pre-GA.
             Request access at{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>.
+            <a href="mailto:support@thebot.club?subject=AgentGuard%20source%20access">support@thebot.club</a>.
           </p>
 
           <h2 id="support">Support</h2>
           <p>
-            Questions, bug reports, or a technical evaluation:{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>, or{' '}
-            <a href="https://calendly.com/hani-thebot/30min">
-              book 30 minutes directly
-            </a>
-            .
+            Questions, bug reports, or a technical evaluation: email{' '}
+            <a href="mailto:support@thebot.club">support@thebot.club</a>.
           </p>
 
           <h2 id="limitations">Limitations</h2>

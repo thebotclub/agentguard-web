@@ -7,9 +7,9 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <div className="container site-header-inner">
-        <Link href="/" className="brand" aria-label="AgentGuard home">
+        <Link href="/" className="brand" aria-label="AgentGuard by The Bot Club, home">
           <BrandMark />
-          <span>AgentGuard</span>
+          <span>AgentGuard <span className="brand-by">by The Bot Club</span></span>
         </Link>
         <nav className="nav" aria-label="Primary">
           <div className="nav-links">
@@ -33,9 +33,9 @@ export function SiteHeader() {
             </Link>
             <a
               className="btn btn-primary btn-sm"
-              href="https://calendly.com/hani-thebot/30min"
+              href="mailto:support@thebot.club?subject=AgentGuard%20review"
             >
-              Book a review
+              Email us
             </a>
           </div>
         </nav>

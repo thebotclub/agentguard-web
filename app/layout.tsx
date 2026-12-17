@@ -6,22 +6,21 @@ import { SiteFooter } from './_components/site-footer';
 export const metadata: Metadata = {
   metadataBase: new URL('https://agentguard.tech'),
   title: {
-    default: 'AgentGuard — Local policy evaluation for AI agent actions',
-    template: '%s · AgentGuard',
+    default: 'AgentGuard by The Bot Club — Local policy evaluation for AI agent actions',
+    template: '%s · AgentGuard by The Bot Club',
   },
   description:
-    'AgentGuard provides local policy contracts and compatibility telemetry for AI agent actions. Executor-owned firewall proof is still in progress.',
+    'AgentGuard by The Bot Club provides local policy contracts and compatibility telemetry for AI agent actions. Executor-owned firewall proof is still in progress.',
   openGraph: {
-    title: 'AgentGuard',
+    title: 'AgentGuard by The Bot Club',
     description:
       'Local policy contracts and compatibility telemetry for AI agent actions, with explicit assurance limits.',
-    url: 'https://agentguard.tech',
-    siteName: 'AgentGuard',
+    siteName: 'AgentGuard by The Bot Club',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AgentGuard',
+    title: 'AgentGuard by The Bot Club',
     description: 'Local policy evaluation and compatibility telemetry for AI agent actions.',
   },
   icons: { icon: '/favicon.svg' },
