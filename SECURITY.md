@@ -4,9 +4,9 @@
 
 Please report security issues privately, not in a public issue.
 
-Use the contact listed under **Support** at
-[agentguard.tech/docs/#support](https://agentguard.tech/docs/#support), and put
-"Security" in the subject line. Include:
+Email [support@thebot.club](mailto:support@thebot.club) (also listed under
+**Support** at [agentguard.tech/docs/#support](https://agentguard.tech/docs/#support)),
+and put "Security" in the subject line. Include:
 
 - what is affected (this website, the npm package `@the-bot-club/agentguard`,
   the PyPI package `agentguard-tech`, or the hosted API)

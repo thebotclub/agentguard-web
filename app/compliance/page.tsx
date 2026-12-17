@@ -30,8 +30,8 @@ export default function CompliancePage() {
             regulator, board, assessor, or independent certifier.
           </p>
           <div className="cta-row" style={{ justifyContent: 'flex-start', marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss a technical evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+              Email us about an evaluation
             </a>
           </div>
         </div>
@@ -187,8 +187,8 @@ third-party acceptance  not claimed`}</pre>
             Inspect the artifacts before assigning assurance.
           </h2>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss a technical evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+              Email us about an evaluation
             </a>
             <Link className="btn btn-secondary" href="/playground">
               Inspect policy decisions

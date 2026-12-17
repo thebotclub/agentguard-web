@@ -24,8 +24,8 @@ export default function OpenClawPage() {
             not firewall proof.
           </p>
           <div className="cta-row" style={{ justifyContent: 'flex-start', marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss an OpenClaw evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20OpenClaw%20evaluation">
+              Email us about OpenClaw
             </a>
             <Link className="btn btn-secondary" href="/docs/#openclaw">
               Read the OpenClaw docs →
@@ -154,8 +154,8 @@ export default function OpenClawPage() {
             Evaluate the hook for what it is today.
           </h2>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss an OpenClaw evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20OpenClaw%20evaluation">
+              Email us about OpenClaw
             </a>
             <Link className="btn btn-secondary" href="/pricing">
               Read availability status

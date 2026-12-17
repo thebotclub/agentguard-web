@@ -41,7 +41,7 @@ export default function PricingPage() {
           <span className="eyebrow plain">Availability</span>
           <h1 style={{ marginTop: 18 }}>No public price or paid tier is offered.</h1>
           <p className="hero-sub" style={{ marginTop: 14 }}>
-            The packages can be inspected today. Commercial terms, service levels,
+            AgentGuard by The Bot Club packages can be inspected today. Commercial terms, service levels,
             retention promises, and broad deployment offers remain unpublished.
           </p>
         </div>
@@ -94,8 +94,8 @@ export default function PricingPage() {
                     deployment promise, or retention term is offered in this phase.
                   </p>
                 </div>
-                <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-                  Discuss a technical evaluation
+                <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+                  Email us about an evaluation
                 </a>
               </div>
             </div>
@@ -143,8 +143,8 @@ export default function PricingPage() {
             Want to evaluate the current artifacts?
           </h2>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">Discuss a technical evaluation</a>
-            <a className="btn btn-secondary" href="mailto:hani@thebot.club">Email the project maintainer</a>
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">Email us about an evaluation</a>
+            <a className="btn btn-secondary" href="/docs/">Read the docs</a>
           </div>
         </div>
       </section>

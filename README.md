@@ -1,11 +1,12 @@
-# agentguard-web
+# agentguard-web: website for AgentGuard by The Bot Club
 
 Source for [agentguard.tech](https://agentguard.tech), the website and
-documentation for AgentGuard: local policy contracts and compatibility
-telemetry for AI agent actions.
+documentation for AgentGuard by The Bot Club: local policy contracts and
+compatibility telemetry for AI agent actions.
 
 Built by **The Bot Club Pty Ltd** (ABN 99 695 980 226), Melbourne, Australia.
-Group site: [thebot.club](https://thebot.club).
+Group site: [thebot.club](https://thebot.club). Contact:
+[support@thebot.club](mailto:support@thebot.club).
 
 This repository holds the website only. The AgentGuard packages themselves are
 published separately:

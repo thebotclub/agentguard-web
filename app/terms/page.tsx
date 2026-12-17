@@ -133,7 +133,7 @@ export default function TermsPage() {
           <h2>9. Contact</h2>
           <p>
             Questions about these Terms:{' '}
-            <a href="mailto:hani@thebot.club">hani@thebot.club</a>.
+            <a href="mailto:support@thebot.club">support@thebot.club</a>.
           </p>
           <p>
             The Bot Club Pty Ltd, Level 27, 101 Collins Street, Melbourne, VIC

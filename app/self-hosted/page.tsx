@@ -24,8 +24,8 @@ export default function SelfHostedPage() {
             isolated-environment assurance claim.
           </p>
           <div className="cta-row" style={{ justifyContent: 'flex-start', marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss source evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20source%20evaluation">
+              Email us about source access
             </a>
             <Link className="btn btn-secondary" href="/docs/#source">
               Read about source access →
@@ -105,8 +105,8 @@ helm template agentguard ./helm/agentguard
             published here.
           </p>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss source evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20source%20evaluation">
+              Email us about source access
             </a>
           </div>
         </div>

@@ -204,11 +204,11 @@ The mapping is the deliverable. The controls are bullets under it. When your ext
 
 ## What This Looks Like for an OpenClaw Fleet Specifically
 
-> **If you're running OpenClaw fleets internally** — and a significant chunk of AU mid-market is, based on what I'm seeing in production environments and [what FleetDM's detection tooling has been flagging](https://fleetdm.com/articles/detecting-ai-agents-like-openclaw-with-automated-tooling) — you have a specific compliance surface that most governance frameworks haven't caught up with yet.
+> **If you're running OpenClaw fleets internally** (and if you're not sure, [FleetDM has published guidance on detecting OpenClaw](https://fleetdm.com/articles/detecting-ai-agents-like-openclaw-with-automated-tooling)), you have a specific compliance surface that most governance frameworks haven't caught up with yet.
 >
 > Each claw in an OpenClaw fleet is an individual "agent" under [CPS 230 §59–71](https://www.apra.gov.au/sites/default/files/2023-07/Prudential%20Standard%20CPS%20230%20Operational%20Risk%20Management%20-%20clean.pdf) (service provider management, because OpenClaw calls external model APIs) **and** §30–43 (operational risk from automated processes). The [Wired piece on OpenClaw's autonomous behaviour](https://www.wired.com/story/malevolent-ai-agent-openclaw-clawdbot/) captures what practitioners have known for a while: these agents have broad tool access, persist across sessions, and can take consequential actions — credit card management, file system access, email — with no deterministic enforcement layer between the model decision and the tool execution.
 >
-> Your only deterministic enforcement point is the `before_tool_call` hook:
+> The earliest point where a deterministic check can run is the `before_tool_call` hook. A hook in the same process can still be disabled or bypassed, so treat it as a check, not as capability separation:
 >
 > ```python
 > async def before_tool_call(agent_id: str, tool: str, args: dict) -> dict:
@@ -242,7 +242,7 @@ The assurance capability you need is not a dashboard. It's a verifiable record: 
 
 ---
 
-I've been building exactly this layer — [AgentGuard](https://agentguard.tech) — because it's the gap I hit running my own production OpenClaw fleet. If you want the evidence pack (evidence mapping templates, policy YAML schemas, audit log specification), it's at [agentguard.tech/compliance](https://agentguard.tech/compliance).
+I'm working on this layer with [AgentGuard by The Bot Club](https://agentguard.tech) because it's the gap I kept hitting running OpenClaw agents myself. It is early: the current packages provide policy evaluation and compatibility telemetry, not a compliance outcome. What it does and does not establish today is set out at [agentguard.tech/compliance](https://agentguard.tech/compliance).
 
 ---
 

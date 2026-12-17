@@ -13,7 +13,7 @@ export default function Home() {
             an agent action.
           </h1>
           <p className="hero-sub">
-            AgentGuard is building a private, last-mile policy boundary for
+            AgentGuard by The Bot Club is building a private, last-mile policy boundary for
             consequential agent actions. The current packages provide policy
             evaluation and compatibility telemetry; executor-owned firewall proof
             remains pending.
@@ -22,8 +22,8 @@ export default function Home() {
             <Link className="btn btn-primary" href="/proof">
               Read the named-action proof
             </Link>
-            <a className="btn btn-secondary" href="https://calendly.com/hani-thebot/30min">
-              Discuss a technical evaluation
+            <a className="btn btn-secondary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+              Email us about an evaluation
             </a>
           </div>
           <div className="hero-meta">
@@ -281,8 +281,8 @@ rules:
             Evaluate the narrow path on its evidence.
           </h2>
           <div className="cta-row" style={{ marginTop: 24 }}>
-            <a className="btn btn-primary" href="https://calendly.com/hani-thebot/30min">
-              Discuss a technical evaluation
+            <a className="btn btn-primary" href="mailto:support@thebot.club?subject=AgentGuard%20technical%20evaluation">
+              Email us about an evaluation
             </a>
             <Link className="btn btn-secondary" href="/playground">
               Inspect policy decisions
