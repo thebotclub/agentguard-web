@@ -1,8 +1,8 @@
 {
   "schemaVersion": "agentguard.web-claim-surfaces/v1",
   "inventoryId": "core-and-public-material-surfaces-2026-08-28",
-  "sourceCoreCommit": "c03aaee7ff9e352d07d5e56d1ca1ebc51bf318b7",
-  "registryDigest": "sha256:c728bd9a3067da23f1c154057baeb16478567b3ae3feec6e856a22480cdc9c05",
+  "sourceCoreCommit": "45230ff586e5a28a90b4bfa97bf6dbf5940f70ab",
+  "registryDigest": "sha256:038d7e25a19246ae9ee3e51aaef50b59f556de32d65b55a5c13db4655a9250ae",
   "surfaces": [
     {
       "id": "web.readme.routes",

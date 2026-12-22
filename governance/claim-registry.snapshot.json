@@ -1,9 +1,9 @@
 {
   "schemaVersion": "agentguard.claim-registry-snapshot/v1",
-  "sourceCoreCommit": "c03aaee7ff9e352d07d5e56d1ca1ebc51bf318b7",
-  "registryDigest": "sha256:c728bd9a3067da23f1c154057baeb16478567b3ae3feec6e856a22480cdc9c05",
-  "generatedAt": "2026-11-02T00:03:52Z",
-  "claimsDigest": "sha256:d2912e133176f410110cd613a8981c8c98359cfa842f2dc1a4952d810ff0f2e2",
+  "sourceCoreCommit": "45230ff586e5a28a90b4bfa97bf6dbf5940f70ab",
+  "registryDigest": "sha256:038d7e25a19246ae9ee3e51aaef50b59f556de32d65b55a5c13db4655a9250ae",
+  "generatedAt": "2026-12-22T07:23:26Z",
+  "claimsDigest": "sha256:fd471af1041f2df8682d810188bda088c77cebb977c8bd79286f3adc070646c4",
   "claims": [
     {
       "id": "public.compliance-and-assurance",
@@ -26,10 +26,10 @@
       "limitations": [
         "No current publishable evidence in this inventory proves regulator sign-off, auditor acceptance, compliance outcomes, or universal enforcement."
       ],
-      "qualification": "These locators are registered as correction-required public copy, not verified outcomes.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "security-product",
+      "qualification": "The website copy was corrected and rechecked at agentguard-web 84160cb on 2026-12-22; these locators stay registered so unsupported outcomes cannot return.",
+      "reviewedAt": "2026-12-22T00:00:00Z",
+      "expiresAt": "2027-01-21T00:00:00Z",
+      "reviewer": "Hani (founder)",
       "surfaceIds": [
         "web.blog.apra-article",
         "web.compliance.page",
@@ -60,10 +60,10 @@
       "limitations": [
         "No comparative market study or exact real-runtime proof is registered."
       ],
-      "qualification": "Current integration evidence supports compatibility source shape only.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "phase-1-authority-review",
+      "qualification": "The exclusivity wording was withdrawn from the website copy, rechecked at agentguard-web 84160cb on 2026-12-22; integration evidence supports compatibility source shape only.",
+      "reviewedAt": "2026-12-22T00:00:00Z",
+      "expiresAt": "2027-01-21T00:00:00Z",
+      "reviewer": "Hani (founder)",
       "surfaceIds": [
         "web.openclaw.page"
       ]
@@ -89,10 +89,10 @@
       "limitations": [
         "This phase does not authorize paid-tier promises, SLA publication, or a broad relaunch."
       ],
-      "qualification": "All commercial and distribution locators remain correction-required until evidence is resolved.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "phase-1-authority-review",
+      "qualification": "The website offers no public prices, paid tiers, retention promises, or SLA, rechecked at agentguard-web 84160cb on 2026-12-22; SLA figures in core docs conflict and are not a published commitment.",
+      "reviewedAt": "2026-12-22T00:00:00Z",
+      "expiresAt": "2027-01-21T00:00:00Z",
+      "reviewer": "Hani (founder)",
       "surfaceIds": [
         "web.pricing.page",
         "web.self-hosted.page"
@@ -117,12 +117,12 @@
         }
       ],
       "limitations": [
-        "Repository source shows assertions but contains no current publishable fleet or customer evidence."
+        "No current publishable fleet or customer evidence is registered, so no such claim may be published."
       ],
-      "qualification": "The assertions remain visibly red for evidence resolution or withdrawal.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "phase-1-authority-review",
+      "qualification": "The fleet and production-history assertions were withdrawn from the website copy, rechecked at agentguard-web 84160cb on 2026-12-22.",
+      "reviewedAt": "2026-12-22T00:00:00Z",
+      "expiresAt": "2027-01-21T00:00:00Z",
+      "reviewer": "Hani (founder)",
       "surfaceIds": [
         "web.about.history",
         "web.footer.claims"
@@ -155,9 +155,9 @@
         "Core API install examples now match package manifests; website routes, configuration, and examples remain separately qualified until corrected."
       ],
       "qualification": "A source example proves only its exact route or manifest relationship, not deployment, publication, or broader product availability.",
-      "reviewedAt": "2026-10-30T00:00:00Z",
-      "expiresAt": "2026-11-29T00:00:00Z",
-      "reviewer": "docs-maintainers",
+      "reviewedAt": "2026-12-22T00:00:00Z",
+      "expiresAt": "2027-01-21T00:00:00Z",
+      "reviewer": "Hani (founder)",
       "surfaceIds": [
         "web.blog.index",
         "web.header.claims",
